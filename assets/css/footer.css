@@ -1,0 +1,9 @@
+footer.pcEtTablette {
+    z-index: 999 !important;
+    width: var(--calculatedAera); height: 60px;
+    position: fixed;
+    bottom: 20px; left: 0;
+    transform: scale(0.5);
+    display: none;
+}
+

@@ -1,0 +1,148 @@
+main {
+    width: 100%; height: auto;
+    z-index: 99;
+    top: calc(40% + 2px); bottom: 0;
+    position: absolute;
+    overflow: scroll;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+input {
+    outline: none;
+    border: 2px solid transparent;
+    border-radius: 25px;
+    font-size: 18px;
+    padding: 10px 10px; margin: 3px 0;
+    max-width: 80%;
+    background: var(--colorBG);
+    color: white;
+    transition: 0.2s ease-in-out;
+} input:focus { border-color: grey; }
+
+.backgroundCache * { user-select: text !important; }
+
+.ContactDIV {
+    width: 92%; min-height: 65px;
+    background: var(--colorBGSur);
+    border-radius: 30px;
+    margin: 5px 0;
+    position: relative;
+    transition: 0.4s;
+}
+
+.ContactDIV i {
+    position: absolute;
+} .ContactDIV i:not(.ContactDIV i.fa-ellipsis-vertical) {
+    left: 18px;
+    font-size: 35px;
+} .ContactDIV i.fa-ellipsis-vertical { right: 18px; font-size: 25px; }
+
+.ContactDIV span {
+    position: absolute;
+    left: calc(18px + 50px);
+}
+
+.ContactDIV:hover {
+    transition: 0.2s;
+    cursor: pointer !important;
+    transform: scale(1.02);
+}
+
+.OptionsCacheContactDiv {
+    width: 65px; height: auto;
+    position: absolute;
+    right: 20px; bottom: 20px;
+    z-index: 99;
+} .OptionsCacheContactDiv button {
+    position: relative;
+    border: none;
+    background: grey;
+    border-radius: 50%;
+    color: white;
+    width: calc(65px - 10px); height: calc(65px - 10px);
+    margin: 5px;
+}
+.OptionsCacheContactDiv button:hover {
+    cursor: pointer;
+}
+.OptionsCacheContactDiv i {
+    font-size: 18px;
+}
+
+.popupInside {
+    width: 100%; height: 100%;
+    background: var(--colorBGSur);
+    border-radius: 25px;
+    z-index: 999 !important;
+    position: absolute;
+}
+
+.containerFormDelete {
+    position: absolute;
+    bottom: 50px;
+}
+
+.popupInside button, .AjouterContactButton {
+    text-decoration: none;
+    margin: 5px;
+    border-radius: 20px;
+    background: grey;
+    color: white;
+    padding: 15px 7px;
+    font-size: 17px;
+    width: 200px;
+    border: none;
+} .popupInside button:hover, .AjouterContactButton:hover {
+    cursor: pointer;
+} .AjouterContactButton { position: absolute; bottom: 50px; }
+
+#exclusive, #errDIV, #cachePopUP, #cachePopUP2, #cachePopUP3, #infoMOBILE,
+.notDisplayedPETITEcran, #confirmationDiv, #modificationsDiv {
+    display: none;
+} #infoMOBILE { margin: 100px 0; }
+
+.backgroundCache {
+    position: fixed;
+    width: 100%; height: 100%;
+    top: 0; left: 0;
+    background: rgba(0, 0, 0, 0.644);
+    z-index: 999 !important;
+    opacity: 0;
+    animation: appearBackgroundcache 0.2s forwards;
+}
+
+.cachePopUP {
+    background: var(--colorBGSur);
+    position: fixed;
+    width: 80%; height: 70vh;
+    opacity: 0;
+    border-radius: 20px;
+    animation: appearGeneralcache 0.2s 0.2s forwards;
+}
+
+.cachePopUP.searchpopup { height: 200px; }
+
+.cachePopUP i:not(.goodIdeaException, .cachePopUP.searchpopup i) { position: absolute; animation: IconCache 1s forwards; }
+.cachePopUP.searchpopup i { animation: IconCache2 1s forwards; }
+
+.cachePopUP *:not(.cachePopUP i, .popupInside, .popupInside *) {
+    opacity: 0;
+    animation: AppearCache 2s 1s forwards;
+}
+
+.cachePopUP h1 { position: absolute; top: 200px; font-size: 6vw; }
+.cachePopUP p { position: relative; top: 20px; }
+.cachePopUP p span { margin: 10px 0; }
+.cachePopUP h3 {
+    position: absolute;
+    bottom: 40px; left: 40px;
+    color: rgb(49, 49, 49);
+}
+
+#siAucun {
+    display: none;
+    margin: 20px;
+    margin-top: 50px;
+}

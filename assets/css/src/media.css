@@ -1,0 +1,47 @@
+@media screen and (min-width: 560px) { .containerFormDelete { flex-direction: row !important; } }
+@media screen and (max-width: 570px) { .cachePopUP h3 { font-size: 13px; } }
+@media screen and (min-width: 637px) { .cachePopUP h1 { font-size: 3vw; } }
+@media screen and (min-width: 700px) {
+    nav {
+        border-bottom: none;
+        border-right-style: solid;
+        border-right-width: 2px;
+        border-image: linear-gradient(var(--colorBGSur), transparent) 1;
+        width: var(--calculatedAera); height: 100%;
+        position: fixed;
+    }
+    nav h1, nav p, nav .specialPosition { position: absolute; }
+    nav h1 { top: 100px; }
+    nav p { top: 150px; }
+    nav .specialPosition {
+        top: 200px; bottom: auto; left: 10px; right: auto;
+        width: calc(100% - (10px *2));
+        margin: auto;
+        flex-direction: column !important;
+    }
+
+    nav .specialPosition button {
+        width: 100%;
+        background: var(--colorBGBtn);
+        border-radius: 20px;
+        margin: 5px 0;
+        display: flex;
+    }
+    .specialPosition button i {
+        position: absolute;
+        left: 20px; margin-top: 14px;
+        font-size: 14px;
+    }
+    .specialPosition button span { display: flex; position: absolute; left: 50px; }
+
+    main {
+        width: 70%;
+        top: 0; right: 0;
+    }
+    .cachePopUP.searchpopup { width: 300px; }
+    .ContactDIV { border-radius: 15px; }
+    #infoMOBILE, .notDisplayedPETITEcran { display: flex; }
+
+    footer.pcEtTablette { display: block; }
+}
+@media screen and (min-width:1220px) { main { width: 85%; } }
